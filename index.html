@@ -1,1 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameGear - Premium Gaming Accessories</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>" />
+    
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>GameGear</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="cart-toggle" aria-label="Open cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="auth-btn login-btn" id="loginBtn"><i class="fas fa-user"></i> <span>Login</span></button>
+                <button class="auth-btn signup-btn" id="signupBtn"><i class="fas fa-user-plus"></i> <span>Sign Up</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">🔥 New Collection 2025</span>
+            <h1>Level Up Your <span class="gradient-text">Gaming</span> Experience</h1>
+            <p>Premium gaming accessories engineered for champions. Elevate your gameplay with gear trusted by pros.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Shop Now
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <i class="fas fa-play-circle"></i> Learn More
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="15000">0</span>
+                    <span class="stat-label">Happy Gamers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="850">0</span>
+                    <span class="stat-label">Products</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.9★</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Collection</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Gear</span></h2>
+                <p class="section-subtitle">Handpicked premium accessories for every type of gamer</p>
+            </div>
+            <div class="products-grid" id="product-grid"></div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">Who We Are</span>
+                    <h2>Built by Gamers, <span class="gradient-text">for Gamers</span></h2>
+                    <p>GameGear was founded in 2025 by <strong>Pawan Timalsina</strong>, a passionate gamer who grew tired of low-quality accessories.</p>
+                    <p>Our mission is to provide <strong>high-performance</strong>, durable gaming gear that enhances your gameplay without breaking the bank.</p>
+                    <div class="about-features">
+                        <div class="feature"><i class="fas fa-trophy"></i> Pro Tested</div>
+                        <div class="feature"><i class="fas fa-shield-alt"></i> 2-Year Warranty</div>
+                        <div class="feature"><i class="fas fa-truck"></i> Free Shipping</div>
+                        <div class="feature"><i class="fas fa-headset"></i> 24/7 Support</div>
+                    </div>
+                </div>
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1592155931584-901ac15763e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gaming Setup" loading="lazy" />
+                        <div class="floating-card card-1">
+                            <i class="fas fa-gamepad"></i>
+                            <span>10K+ Sold</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-star"></i>
+                            <span>4.9★ Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+                <p class="section-subtitle">Have questions? We'd love to hear from you!</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-name"><i class="fas fa-user"></i> Your Name</label>
+                        <input type="text" id="contact-name" placeholder="Enter your full name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email"><i class="fas fa-envelope"></i> Email Address</label>
+                        <input type="email" id="contact-email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message"><i class="fas fa-comment"></i> Message</label>
+                        <textarea id="contact-message" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+                <div class="contact-info-grid">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Gaming Street, Tech City</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>(123) 456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>support@gamegear.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon-Fri: 9AM - 8PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-gamepad"></i>
+                        <span>GameGear</span>
+                    </div>
+                    <p>Premium gaming accessories for the next generation of gamers.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Subscribe</h4>
+                    <p>Get exclusive deals and gaming news</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your Email" />
+                        <button type="button"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GameGear. All rights reserved. Made with <i class="fas fa-heart"></i> by Pawan Timalsina</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== CART SIDEBAR ===== -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Your Cart</h3>
+            <button class="cart-close" id="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+                <span>Start shopping to add items</span>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-amount">$0.00</span>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkout-btn">
+                <i class="fas fa-lock"></i> Proceed to Payment
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== PAYMENT MODAL (SCROLLABLE) ===== -->
+    <div class="modal" id="payment-modal">
+        <div class="modal-content payment-modal-content scrollable-payment">
+            <button class="modal-close" id="close-payment"><i class="fas fa-times"></i></button>
+            
+            <div class="payment-header">
+                <h2><i class="fas fa-credit-card"></i> Complete Payment</h2>
+                <p class="payment-subtitle">Secure checkout powered by GameGear</p>
+            </div>
+
+            <div class="payment-order-summary">
+                <h3>Order Summary</h3>
+                <div id="payment-order-items"></div>
+                <div class="payment-divider"></div>
+                <div class="payment-total">
+                    <span>Total Amount</span>
+                    <span id="payment-total-amount">$0.00</span>
+                </div>
+            </div>
+
+            <div class="payment-methods">
+                <h3>Payment Method</h3>
+                <div class="payment-method-options">
+                    <button class="payment-method-btn active" data-method="card">
+                        <i class="fas fa-credit-card"></i> Credit Card
+                    </button>
+                    <button class="payment-method-btn" data-method="esewa">
+                        <i class="fas fa-wallet"></i> eSewa
+                    </button>
+                    <button class="payment-method-btn" data-method="khalti">
+                        <i class="fas fa-mobile-alt"></i> Khalti
+                    </button>
+                </div>
+            </div>
+
+            <div class="payment-form-container" id="card-payment-form">
+                <div class="payment-card-preview">
+                    <div class="card-preview-inner">
+                        <div class="card-chip"><i class="fas fa-microchip"></i></div>
+                        <div class="card-number-display">•••• •••• •••• 4242</div>
+                        <div class="card-details">
+                            <div>
+                                <span>Card Holder</span>
+                                <span class="card-holder-display">JOHN DOE</span>
+                            </div>
+                            <div>
+                                <span>Expires</span>
+                                <span class="card-expiry-display">12/25</span>
+                            </div>
+                        </div>
+                        <div class="card-brand"><i class="fas fa-credit-card"></i></div>
+                    </div>
+                </div>
+
+                <div class="payment-form">
+                    <div class="form-group">
+                        <label for="card-name">Cardholder Name</label>
+                        <input type="text" id="card-name" placeholder="John Doe" />
+                    </div>
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19" />
+                        <span class="card-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-cc-amex"></i>
+                        </span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group" style="flex:1;">
+                            <label for="card-expiry">Expiration Date</label>
+                            <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" />
+                        </div>
+                        <div class="form-group" style="flex:1;">
+                            <label for="card-cvc">Security Code</label>
+                            <input type="text" id="card-cvc" placeholder="CVC" maxlength="4" />
+                            <span class="cvc-tooltip" title="3-4 digit security code">?</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="card-email">Email Receipt To</label>
+                        <input type="email" id="card-email" placeholder="your@email.com" />
+                    </div>
+                </div>
+
+                <div class="payment-actions">
+                    <button class="btn btn-secondary" id="back-to-cart">
+                        <i class="fas fa-arrow-left"></i> Back to Cart
+                    </button>
+                    <button class="btn btn-primary" id="submit-payment">
+                        <i class="fas fa-lock"></i> Pay $<span id="pay-amount">0.00</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="payment-form-container" id="esewa-payment-form" style="display:none;">
+                <div class="esewa-payment-info">
+                    <div class="esewa-logo">
+                        <i class="fas fa-wallet"></i>
+                        <span>eSewa</span>
+                    </div>
+                    <p>You will be redirected to eSewa to complete your payment securely.</p>
+                    <div class="esewa-features">
+                        <span><i class="fas fa-check-circle"></i> Secure</span>
+                        <span><i class="fas fa-check-circle"></i> Fast</span>
+                        <span><i class="fas fa-check-circle"></i> Trusted</span>
+                    </div>
+                </div>
+                <div class="payment-actions">
+                    <button class="btn btn-secondary" id="back-to-cart-esewa">
+                        <i class="fas fa-arrow-left"></i> Back to Cart
+                    </button>
+                    <button class="btn btn-primary" id="pay-with-esewa">
+                        <i class="fas fa-wallet"></i> Pay with eSewa
+                    </button>
+                </div>
+            </div>
+
+            <div class="payment-form-container" id="khalti-payment-form" style="display:none;">
+                <div class="khalti-payment-info">
+                    <div class="khalti-logo">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Khalti</span>
+                    </div>
+                    <p>Pay securely using your Khalti wallet.</p>
+                    <div class="khalti-features">
+                        <span><i class="fas fa-check-circle"></i> Mobile Wallet</span>
+                        <span><i class="fas fa-check-circle"></i> Instant</span>
+                        <span><i class="fas fa-check-circle"></i> Secure</span>
+                    </div>
+                </div>
+                <div class="payment-actions">
+                    <button class="btn btn-secondary" id="back-to-cart-khalti">
+                        <i class="fas fa-arrow-left"></i> Back to Cart
+                    </button>
+                    <button class="btn btn-primary" id="pay-with-khalti">
+                        <i class="fas fa-mobile-alt"></i> Pay with Khalti
+                    </button>
+                </div>
+            </div>
+
+            <div class="payment-processing" id="payment-processing" style="display:none;">
+                <div class="processing-spinner">
+                    <i class="fas fa-spinner fa-spin"></i>
+                </div>
+                <h3>Processing Your Payment</h3>
+                <p>Please wait while we complete your transaction...</p>
+            </div>
+
+            <div class="payment-success" id="payment-success" style="display:none;">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Payment Successful!</h3>
+                <p>Thank you for your purchase. A receipt has been sent to your email.</p>
+                <div class="success-details">
+                    <div><span>Transaction ID:</span> <span id="txn-id">#TX-2025-001</span></div>
+                    <div><span>Amount Paid:</span> <span id="paid-amount">$0.00</span></div>
+                    <div><span>Payment Method:</span> <span id="payment-method">Credit Card</span></div>
+                </div>
+                <button class="btn btn-primary" id="continue-shopping">
+                    <i class="fas fa-shopping-bag"></i> Continue Shopping
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== AUTH MODAL (BLUE THEME) ===== -->
+    <div class="modal" id="auth-modal">
+        <div class="modal-content auth-modal-content">
+            <span class="close-modal" id="close-auth">&times;</span>
+            <div class="auth-header">
+                <h2>Create an Account</h2>
+                <p>Join GameGear and level up your gaming experience</p>
+            </div>
+            <div class="auth-tabs">
+                <div class="auth-tab active" data-tab="login">Login</div>
+                <div class="auth-tab" data-tab="signup">Sign Up</div>
+            </div>
+            
+            <!-- Login Form -->
+            <div class="auth-form active" id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" placeholder="Your Email" />
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Your Password" />
+                </div>
+                <a href="#" class="forgot-password" id="forgot-password">Forgot Password?</a>
+                <button class="btn btn-primary btn-block" id="login-btn">Login</button>
+                <div class="auth-switch-link">Don't have an account? <a href="#" id="switch-to-signup">Sign Up</a></div>
+            </div>
+            
+            <!-- Signup Form -->
+            <div class="auth-form" id="signup-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" placeholder="Your Name" />
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email</label>
+                    <input type="email" id="signup-email" placeholder="Your Email" />
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" placeholder="Create Password" />
+                </div>
+                <div class="form-group">
+                    <label for="signup-confirm">Confirm Password</label>
+                    <input type="password" id="signup-confirm" placeholder="Confirm Password" />
+                </div>
+                <button class="btn btn-primary btn-block" id="signup-btn">Sign Up</button>
+                <div class="auth-switch-link">Already have an account? <a href="#" id="switch-to-login">Login</a></div>
+            </div>
+            
+            <!-- Forgot Password Form -->
+            <div class="auth-form" id="forgot-form">
+                <h2>Reset Your Password</h2>
+                <p>Enter your email address and we'll send you a link to reset your password.</p>
+                <div class="form-group">
+                    <label for="forgot-email">Email</label>
+                    <input type="email" id="forgot-email" placeholder="Your Email" />
+                </div>
+                <button class="btn btn-primary btn-block" id="reset-btn">Send Reset Link</button>
+                <a href="#" class="forgot-password" id="back-to-login" style="text-align: center; display: block; margin-top: 15px;">Back to Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Success!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
